@@ -14,3 +14,6 @@ This branch adds a simulation workspace for CAS Box B3 / WAVE ROVER R07 alongsid
 - CAS Box dimensions, wheel track/radius, sensor bearings/mounting points and metric campus geometry are editable estimates where not measured.
 - The campus diagram is not surveyed. The B → H route is a candidate path-planner test; confirm entrances, walkways, terrain and obstacles before using a real rover.
 - The main ESP32 firmware and rover firmware are not changed by the simulation additions.
+
+## CAS box firmware v13–v31
+Each version has a detailed README (changes, flashing, dashboard, simulation, field results, videos): see [`firmware/versions/`](firmware/versions/). Current version on the rover: **v31** ([README](firmware/versions/v31/README.md)). Mission overview: [`cas_box_mission/README.md`](cas_box_mission/README.md).

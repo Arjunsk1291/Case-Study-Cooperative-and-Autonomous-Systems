@@ -1,0 +1,71 @@
+Panels: []
+Visualization Manager:
+  Class: ""
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Grid
+      Enabled: false
+      Cell Size: 5
+      Plane Cell Count: 40
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Campus (campus_world.py)
+      Enabled: true
+      Topic: {Value: /world, Durability Policy: Transient Local}
+    - Class: rviz_default_plugins/MarkerArray
+      Name: People
+      Enabled: true
+      Topic: {Value: /people}
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Weather
+      Enabled: true
+      Topic: {Value: /weather}
+    - Class: rviz_default_plugins/RobotModel
+      Name: Rover (WAVE ROVER + box + LD20)
+      Enabled: true
+      Description Source: Topic
+      Description Topic: {Value: /robot_description, Durability Policy: Transient Local}
+      Visual Enabled: true
+    - Class: rviz_default_plugins/LaserScan
+      Name: LiDAR (90 beams)
+      Enabled: true
+      Topic: {Value: /scan, Depth: 5, Reliability Policy: Reliable, History Policy: Keep Last, Durability Policy: Volatile}
+      Style: Spheres
+      Size (m): 0.13
+      Decay Time: 0
+      Color Transformer: FlatColor
+      Color: 230; 30; 30
+      Use Fixed Frame: true
+    - Class: rviz_default_plugins/Path
+      Name: Rover track
+      Enabled: true
+      Topic: {Value: /path}
+      Color: 30; 110; 200
+      Line Style: Billboards
+      Line Width: 0.06
+  Global Options:
+    Fixed Frame: map
+    Background Color: 168; 196; 222
+    Frame Rate: 30
+  Tools:
+    - Class: rviz_default_plugins/MoveCamera
+  Views:
+    Current:
+      Class: rviz_default_plugins/ThirdPersonFollower
+      Name: Follow
+      Target Frame: base_link
+      Distance: 8
+      Pitch: 0.78
+      Yaw: 3.14159
+      Focal Point: {X: 1.0, Y: 0, Z: 0.0}
+      Focal Shape Size: 0.05
+      Focal Shape Fixed Size: false
+      Near Clip Distance: 0.01
+    Saved: ~
+Window Geometry:
+  Displays: {collapsed: true}
+  Height: 1048
+  Width: 1414
+  X: 66
+  Y: 32
+  Hide Left Dock: true
+  Hide Right Dock: true
